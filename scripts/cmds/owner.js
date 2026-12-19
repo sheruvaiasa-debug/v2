@@ -21,16 +21,16 @@ module.exports = {
 ╭━━━━ 👑 Oᴡɴᴇʀ Iɴғᴏ ━━━━╮
 
 🏷 Nᴀᴍᴇ
-└─ MOJAHAID 🤖 👑
+└─ Nahid👑
 
 🎀 Nɪᴄᴋ
-└─Obi TO 🎀
+└─Shuvo🎀
 
 🎂 Aɢᴇ
 └─ 20😘
 
 💞 Rᴇʟᴀᴛɪᴏɴ
-└─ ❥۵།🌸𝐏𝐢𝐜𝐜𝐢♡︎R̶i̶n̶シ"🌸⎯⃝🦋
+└─ ❥۵།🌸Single proシ"🌸⎯⃝🦋
 
 💼 Wᴏʀᴋ
 └─ Job + bodybuilder 😎
@@ -39,22 +39,22 @@ module.exports = {
 └─ Sᴇᴄʀᴇᴛ 🤫
 
 📍 Lᴏᴄᴀᴛɪᴏɴ
-└─ Tangail 
+└─ Jhenaidah 
 
 ╰━━━━━ 🔗 Cᴏɴᴛᴀᴄᴛ ━━━━━━╯
 
-📘 Fʙ ➜ Moja haid
+📘 Fʙ ➜ FMZ NAHID
 
 💬 Tɢ ➜ secret
 
-📞 Wᴀ ➜ 01607091537
+📞 Wᴀ ➜ 0194767***
 `;
 
     const cacheDir = path.join(__dirname, "cache");
     const imgPath = path.join(cacheDir, "owner.jpg");
 
     // Direct image URL
-    const imgLink = "https://i.imgur.com/DzsX8sv.jpeg";
+    const imgLink = "https://i.imgur.com/RWKpBrF.jpeg";
 
     try {
       // Create cache folder

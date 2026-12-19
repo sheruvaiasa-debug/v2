@@ -118,7 +118,7 @@ module.exports = {
     msg += `彡 𝗡𝗘𝗫𝗧 𝗣𝗔𝗚𝗘 彡\n`;
     if (page < totalPage) msg += `   👉 Next : ${prefix}help ${page + 1}\n`;
     if (page > 1) msg += `   👈 Prev : ${prefix}help ${page - 1}\n`;
-    msg += `   👤 Admin : MOJAHAID\n`;
+    msg += `   👤 Admin : Nahid\n`;
     msg += `   💡 Tip : ${prefix}help <command> = Command Info`;
 
     if (loadingMsg) {

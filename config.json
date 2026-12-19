@@ -24,13 +24,13 @@
     "enable": false
   },
   "adminBot": [
-    "61593067372418"
+    "61593339005559"
   ],
   "devUsers": [
-    "61593067372418"
+    "61593339005559"
   ],
   "premiumUsers": [
-    "61593067372418"
+    "61593339005559"
   ],
   "reactBy": {
     "delete": [
@@ -58,8 +58,8 @@
     "whiteListIds": [],
     "notes": "if you enable this feature, only the ids in the whiteListIds section can use the bot"
   },
-  "nickNameBot": "🎀♡mx λi♡🦋くめ",
-  "prefix": "/",
+  "nickNameBot": "🎀♡sheru vai♡🦋くめ",
+  "prefix": ".",
   "adminPrefix": "π",
   "usePrefix": {
     "enable": true,
